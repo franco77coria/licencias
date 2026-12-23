@@ -1,10 +1,8 @@
 {
   "activo": true,
-  "mensaje": "El período de licencia vigente ha finalizado. Para reactivar el sistema y continuar utilizándolo con normalidad, por favor comuníquese con el desarrollador para regularizar el estado de su cuenta.",
-  "mensajeBloqueo": "El período de licencia vigente ha finalizado. Para reactivar el sistema y continuar utilizándolo con normalidad, por favor comuníquese con el desarrollador para regularizar el estado de su cuenta.",
-  "fechaLimite": "2026-12-22",
-  "ultimaVersion": "1.6.3",
-  "notas": "AVISO DE LICENCIA\n\nSe encuentra pendiente la regularización de la licencia asociada a este sistema. Para evitar interrupciones en el servicio, el acceso permanecerá activo hasta el 23 de diciembre.\n\nPor favor, comuníquese con el desarrollador para mantener el sistema habilitado.",
-  "urlDescarga": null,
-  "obligatoria": true
+  "fechaLimite": null,
+  "ultimaVersion": "1.6.2",
+  "notas": "Correccion para que funcione la descarga masiva de todos los QR en PNG ('Descargar todos los QR (PNG)'), Ver QR individual y Ver QR de Mesa, creando la carpeta automatica lista para Google Drive.",
+  "urlDescarga": "https://github.com/franco77coria/licencias/releases/download/v1.6.2/Instalador-Sistema-JANOS-1.6.2.exe",
+  "obligatoria": false
 }
