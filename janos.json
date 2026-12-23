@@ -1,8 +1,8 @@
 {
   "activo": true,
   "fechaLimite": null,
-  "ultimaVersion": "1.6.2",
-  "notas": "Correccion para que funcione la descarga masiva de todos los QR en PNG ('Descargar todos los QR (PNG)'), Ver QR individual y Ver QR de Mesa, creando la carpeta automatica lista para Google Drive.",
-  "urlDescarga": "https://github.com/franco77coria/licencias/releases/download/v1.6.2/Instalador-Sistema-JANOS-1.6.2.exe",
+  "ultimaVersion": "2.0.0",
+  "notas": "Versión 2.0.0 definitiva: sistema completamente liberado para uso permanente sin restricciones ni vencimiento, con mejoras de estabilidad y limpieza interna.",
+  "urlDescarga": "https://github.com/franco77coria/licencias/releases/download/v2.0.0/Instalador-Sistema-JANOS-2.0.0.exe",
   "obligatoria": false
 }
